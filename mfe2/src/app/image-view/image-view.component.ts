@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component } from '@angular/core';
+import { Component, OnInit } from '@angular/core';
 import { CardModule } from 'primeng/card';
 
 @Component({
@@ -12,6 +12,12 @@ import { CardModule } from 'primeng/card';
   templateUrl: './image-view.component.html',
   styleUrl: './image-view.component.scss'
 })
-export class ImageViewComponent {
+export class ImageViewComponent implements OnInit {
+
+  searchText: string = '';
+
+  ngOnInit(): void {
+    this.searchText = (window as any).searchText;
+  }
 
 }

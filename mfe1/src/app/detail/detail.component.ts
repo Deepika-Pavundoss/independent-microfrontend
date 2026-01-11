@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component } from '@angular/core';
+import { Component, OnInit } from '@angular/core';
 import { MatCardModule } from '@angular/material/card';
 import { MatIconModule } from '@angular/material/icon';
 
@@ -14,6 +14,11 @@ import { MatIconModule } from '@angular/material/icon';
   templateUrl: './detail.component.html',
   styleUrl: './detail.component.scss'
 })
-export class DetailComponent {
+export class DetailComponent implements OnInit {
 
+  searchText: string = '';
+
+  ngOnInit(): void {
+    this.searchText = (window as any).searchText;
+  }
 }
