@@ -1,0 +1,21 @@
+.layout {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+    padding: 10px;
+
+    .left,
+    .right {
+        padding-top: 60px;
+        flex: 1;
+        min-height: -webkit-fill-available;
+    }
+
+    .center {
+        display: flex;
+        min-height: 75vh !important;
+        align-items: center;
+        justify-content: center;
+    }
+}

@@ -1,0 +1,4 @@
+{
+    "mfe1": "http://localhost:5001/remoteEntry.json",
+    "mfe2": "http://localhost:5002/remoteEntry.json"
+}

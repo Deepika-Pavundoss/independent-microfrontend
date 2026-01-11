@@ -1,0 +1,16 @@
+.search-wrapper {
+  position: relative;
+  width: 50vw;
+}
+
+.search-input {
+  width: 100%;
+  padding: 0.75rem 0.75rem 0.75rem 2.5rem;
+  border-radius: 999px;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/* Focus micro-interaction */
+.search-input:focus {
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25);
+}

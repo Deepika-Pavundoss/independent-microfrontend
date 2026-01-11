@@ -1,0 +1,4 @@
+<form class="search-wrapper" [class.empty]="!searchText" (ngSubmit)="onSubmit()">
+  <input class="search-input" pInputText type="text" name="search" [(ngModel)]="searchText" placeholder="Ask me anything and enter to search"
+    autocomplete="off" />
+</form>

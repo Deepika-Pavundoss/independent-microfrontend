@@ -1,0 +1,18 @@
+<div class="layout">
+  <div class="center" *ngIf="!right$ && !left$">
+    <router-outlet />
+  </div>
+
+  <div class="left" *ngIf="left$">
+    <ng-container *ngIf="left$ | async as leftComponent">
+      <ng-container *ngComponentOutlet="leftComponent"></ng-container>
+    </ng-container>
+  </div>
+
+  <div class="right" *ngIf="right$">
+    <ng-container *ngIf="right$ | async as rightComponent">
+      <ng-container *ngComponentOutlet="rightComponent"></ng-container>
+    </ng-container>
+  </div>
+
+</div>
